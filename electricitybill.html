@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electricity Bill Converter</title>
+  </head>
+  <body>
+    <script>
+      let unit = prompt("Enter your unit");
+      let total = 0;
+      if (unit <= 100) {
+        total = unit * 5;
+        document.write("Total Bill is :" +total);
+      } else if (unit <= 200) {
+        total = 100 * 5 + (unit - 100) * 7;
+        document.write("Total Bill is :" +total);
+      } else {
+        total = 100 * 5 + 100 * 7 + (unit - 200) * 10;
+        document.write("Total Bill is :" +total);
+      }
+    </script>
+  </body>
+</html>
