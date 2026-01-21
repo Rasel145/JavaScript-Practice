@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>palindrome Checker</title>
+</head>
+<body>
+    <script>
+        let string =prompt("Please Enter string");
+        function palindrome(input){
+            let reversed = input.split('').reverse().join('');
+            if(string === reversed){
+                document.write("This is a palindrome" );
+            }else{
+                document.write("This is not a  palindrome");
+            }
+
+        }
+        palindrome(string);
+    </script>
+</body>
+</html>
